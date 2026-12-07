@@ -27,6 +27,7 @@ class Main {
     while (running) {
       System.out.println("1 - Dodaj studenta");
       System.out.println("2 - Wyświetl studentów");
+      System.out.println("3 - Znajdź studenta");
       System.out.println("0 - Zakończ");
       int choice = scanner.nextInt();
       scanner.nextLine();
@@ -37,7 +38,7 @@ class Main {
           System.out.println("Podaj wiek");
           int age = scanner.nextInt();
           scanner.nextLine();
-          System.out.println("Podaj miesiac");
+          System.out.println("Podaj date urodzenia");
           String dob = scanner.nextLine();
           try {
 
@@ -53,6 +54,17 @@ class Main {
               System.out.println(current.ToString());
             }
           } catch (IOException e) {
+          }
+          break;
+        case 3:
+          System.out.println("Podaj imie do wyszukania");
+          String sname = scanner.nextLine();
+          Student found = s.findStudentByName(sname);
+          if(found != null){
+            System.out.println("Znaleziono " + found.GetName() +" "+ found.GetAge()+" "+ found.GetDob());
+          }
+          else{
+            System.out.println("Nie znaleziono takiej osoby");
           }
           break;
         case 0:

@@ -32,6 +32,18 @@ public class Service {
   }
 
   public Student findStudentByName(String name) {
+    try {
+        var students = getStudents();
+
+        for (Student student : students) {
+            if (student.GetName().equalsIgnoreCase(name)) {
+                return student;
+            }
+        }
+    } catch (IOException e) {
+        e.printStackTrace();
+    }
+
     return null;
   }
 }
