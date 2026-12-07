@@ -38,10 +38,10 @@ class Main {
           int age = scanner.nextInt();
           scanner.nextLine();
           System.out.println("Podaj miesiac");
-          String month = scanner.nextLine();
+          String dob = scanner.nextLine();
           try {
 
-            s.addStudent(new Student(name, age, month));
+            s.addStudent(new Student(name, age, dob));
             scanner.nextLine();
           } catch (IOException e) {
           }

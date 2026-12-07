@@ -2,12 +2,12 @@ public class Student {
 
   private String Name;
   private int Age;
-  private String Month;
+  private String Dob;
 
-  public Student(String name, int age, String month) {
+  public Student(String name, int age, String dob) {
     Name = name;
     Age = age;
-    Month = month;
+    Dob = dob;
   }
 
   public String GetName() {
@@ -18,12 +18,12 @@ public class Student {
     return Age;
   }
 
-  public String GetMonth() {
-    return Month;
+  public String GetDob() {
+    return Dob;
   }
 
   public String ToString() {
-    return Name + " " + Integer.toString(Age) + " " + Month;
+    return Name + " " + Integer.toString(Age) + " " + Dob;
   }
 
   public static Student Parse(String str) {
